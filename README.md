@@ -1,221 +1,83 @@
 # zero-shot-prompts-hospital-ops
 Five tested zero-shot prompts for hospital front-office tasks, weak vs strong, with scores.
+🏥 Zero-shot Prompts for Hospital Operations 🤖
+Applying Prompt Engineering to Real-World Healthcare Management
 
-# 🎯 Zero-Shot Prompts for Hospital Operations
+📚 Course: Prompt Engineering, AI & ML
+🎓 Programme: MBA Healthcare
+🏫 Institution: Chitkara Business School
+📅 Session: Day 1
+✍️ Author: [Your Name]
 
-### 🏥 Applying Prompt Engineering in Healthcare Management
+💡 The Idea
 
-![Healthcare](https://img.shields.io/badge/Domain-Healthcare-blue)
-![AI](https://img.shields.io/badge/Technology-Generative_AI-purple)
-![Prompt Engineering](https://img.shields.io/badge/Skill-Zero_Shot_Prompting-orange)
-![MBA](https://img.shields.io/badge/Program-MBA_Healthcare-green)
-![CLO02](https://img.shields.io/badge/Learning_Outcome-CLO02-red)
+A zero-shot prompt is an instruction given to an AI model without providing any examples of the expected output.
 
-## 👨‍🎓 Project Information
+In healthcare management, clear instructions are important because AI-generated responses must be accurate, understandable, and relevant to hospital operations.
 
-| Particular | Details |
-|---|---|
-| Author | Pratham Mishra |
-| Roll Number | 2620983089 |
-| Program | MBA Healthcare Management |
-| Institute | Chitkara Business School |
-| University | Chitkara University, Punjab |
-| Batch | 2026–2028 |
-| Course | Prompt Engineering, AI & ML |
-| Assignment | Day 1 – Zero-Shot Prompting |
+In this project, I explored how prompt quality affects AI responses by comparing weak and strong prompts across five common hospital operations tasks.
 
----
+I used the R-T-C-F-C framework to design effective prompts:
 
-## 💡 The Idea
+🎭 R – Role: Define who the AI should act as.
+🎯 T – Task: Clearly explain what the AI needs to do.
+🏥 C – Context: Provide relevant background information.
+📋 F – Format: Specify how the response should be presented.
+⚠️ C – Constraints: Set limitations and requirements for the response.
+🔬 The Five Tasks
 
-Zero-shot prompting is a technique where an AI model performs a task without being provided with any examples of the expected output.
+I tested five practical healthcare administration scenarios:
 
-The effectiveness of the response depends on how clearly the instructions are written.
+No.	Hospital Operations Task	Weak Score	Strong Score
+1️⃣	Explain Bed Occupancy Rate to front-desk staff	[ ]/5	[ ]/5
+2️⃣	Summarise a NABH news paragraph	[ ]/5	[ ]/5
+3️⃣	Classify a patient complaint	[ ]/5	[ ]/5
+4️⃣	Translate fasting instructions into Hindi or Punjabi	[ ]/5	[ ]/5
+5️⃣	Draft an email to a TPA about a delayed claim	[ ]/5	[ ]/5
 
-This project uses the **R-T-C-F-C framework** to develop structured and practical prompts for everyday hospital operations.
+Scoring: Each prompt was evaluated on a scale of 1–5 based on the quality, clarity, relevance, and usefulness of the AI-generated response.
 
-## 🧩 R-T-C-F-C Framework
+⭐ Best Prompt (Example)
 
-| Component | Meaning | Purpose |
-|---|---|---|
-| 🎭 R | Role | Define the AI's expertise |
-| 🎯 T | Task | Specify what needs to be done |
-| 🏥 C | Context | Provide relevant background |
-| 📋 F | Format | Define the expected output |
-| 🛡️ C | Constraints | Establish limitations and safety rules |
+My strongest prompt from the five tasks:
 
-> Clear Instructions + Relevant Context + Defined Constraints = Better AI Responses
+[Paste your best strong prompt here.]
 
----
+Why this prompt worked well:
 
-## 🎯 Project Objectives
+[Explain briefly how the Role, Task, Context, Format, and Constraints improved the AI response.]
 
-- Understand zero-shot prompting.
-- Compare weak and structured prompts.
-- Apply AI to practical hospital operations.
-- Improve administrative communication.
-- Evaluate the quality of AI-generated responses.
-- Develop reusable healthcare prompts.
+📈 What I Learned
+🎯 Clear instructions produce more useful and structured AI responses.
+🧠 The R-T-C-F-C framework helps transform vague instructions into effective prompts.
+🏥 Zero-shot prompting can support everyday hospital operations, including communication, patient support, administration, and documentation.
 
----
+Key takeaway: Better prompts lead to better AI outputs. In healthcare, clarity and context are essential for making AI genuinely useful.
 
-## 📊 The Five Hospital Operations Tasks
+📁 Project Files
+File / Folder	Description
+📝 prompts.md	All five strong prompts, ready to reuse
+📊 Zero_Shot_Prompt_Log.xlsx	Weak vs. strong prompt comparison and scoring
+🚀 Skills Demonstrated
+🤖 Zero-Shot Prompting
+🎯 R-T-C-F-C Prompt Design
+✍️ Prompt Engineering
+📊 Prompt Evaluation and Logging
+🏥 AI Applications in Hospital Operations
+💡 Critical Thinking and Communication
 
-| Task | ❌ Weak Score | ✅ Strong Score |
-|---|:---:|:---:|
-| 🛏️ Explain bed occupancy rate to front-desk staff | TBD/5 | TBD/5 |
-| 📰 Summarise a NABH news paragraph | TBD/5 | TBD/5 |
-| 🗣️ Classify a patient complaint | TBD/5 | TBD/5 |
-| 🌐 Translate a fasting instruction into Hindi or Punjabi | TBD/5 | TBD/5 |
-| 📧 Email a TPA about a delayed claim | TBD/5 | TBD/5 |
-| **Total Score** | **TBD/25** | **TBD/25** |
+Course Learning Outcome: CLO02
 
-### 📏 Evaluation Criteria
+🤝 AI Usage & Academic Integrity
 
-The responses are assessed based on:
+AI-generated outputs were created using [ChatGPT / Claude].
 
-- Accuracy
-- Clarity
-- Relevance
-- Completeness
-- Practical usability
+The prompt designs, weak-versus-strong comparisons, and evaluation scores are my own work.
 
----
+AI was used as a learning and experimentation tool to understand how structured instructions influence output quality.
 
-## 🏆 Best Prompt – Proposed Example
+🌟 Final Thought
 
-### Patient Complaint Classification
+"The quality of AI output begins with the quality of human instructions."
 
-> Act as a patient relations manager in a 300-bed multispecialty hospital in Punjab, India.
->
-> Analyse the patient complaint and classify it into an appropriate category, such as waiting time, billing, staff behaviour, clinical care, cleanliness or communication.
->
-> Identify the urgency level, responsible department and recommended administrative action.
->
-> Present the response in a structured table using simple and professional language.
->
-> Maintain patient confidentiality, avoid unsupported assumptions and flag potential patient safety concerns for immediate human review.
->
-> Patient complaint: [Insert anonymised patient complaint]
-
-### 🔍 Why This Prompt Is Effective
-
-- Clearly defines the role and task.
-- Provides relevant hospital context.
-- Specifies the expected output format.
-- Includes patient privacy and safety constraints.
-- Generates actionable administrative recommendations.
-
----
-
-## 🏥 Healthcare Industry Relevance
-
-| Application | Expected Benefit |
-|---|---|
-| Bed Management | Improved resource utilisation |
-| NABH Accreditation | Better understanding of quality standards |
-| Complaint Management | Efficient grievance resolution |
-| Patient Communication | Improved patient understanding |
-| Insurance and TPA | Efficient claim coordination |
-
----
-
-## 💡 What I Learned
-
-Through this exercise, I aim to understand that getting a useful response from AI is not just about asking questions but about providing clear and structured instructions.
-
-As a healthcare management student, I recognise that prompt engineering can improve hospital efficiency, administrative communication and decision-making while maintaining patient safety and confidentiality.
-
----
-
-## 📂 Repository Structure
-
-    Zero-Shot-Hospital-Operations/
-    │
-    ├── README.md
-    ├── prompts.md
-    └── Zero_Shot_Prompt_Log.xlsx
-
-## 📁 Project Files
-
-| File | Description |
-|---|---|
-| [prompts.md](./prompts.md) | Five structured prompts ready to reuse |
-| [Zero_Shot_Prompt_Log.xlsx](./Zero_Shot_Prompt_Log.xlsx) | Weak vs strong prompt evaluation log |
-| README.md | Project overview and documentation |
-
----
-
-## 🛠️ Tools Used
-
-- 🤖 ChatGPT – Prompt development and response generation
-- 📊 Microsoft Excel – Prompt logging and evaluation
-- 📝 Markdown – Documentation
-- 💻 GitHub – Project portfolio
-
----
-
-## 🚀 Skills Demonstrated
-
-- Zero-Shot Prompting
-- R-T-C-F-C Prompt Design
-- Prompt Logging
-- AI Output Evaluation
-- Healthcare Operations Management
-- Critical Thinking
-- Digital Health Literacy
-- Administrative Communication
-
----
-
-## 🎓 Course Learning Outcome
-
-**CLO02 – Prompt Engineering**
-
-Apply structured prompting techniques to generate relevant, reliable and actionable AI responses for healthcare management scenarios.
-
----
-
-## 🔐 Responsible AI in Healthcare
-
-- Protect patient privacy and confidentiality.
-- Verify AI-generated information before implementation.
-- Use approved clinical instructions for translations.
-- Maintain human oversight in healthcare decisions.
-- Use AI as a supporting tool, not a replacement for professional judgment.
-
----
-
-## 🤖 AI Use and Academic Transparency
-
-ChatGPT assisted in prompt development and README documentation.
-
-The final prompt testing, scoring, observations and conclusions are the responsibility of the author.
-
-This project is developed for academic and educational purposes.
-
----
-
-## 👨‍💻 About the Author
-
-**Pratham Mishra**
-
-🎓 MBA Healthcare Management | Chitkara University
-
-💻 Interested in Digital Health, Healthcare Analytics, Artificial Intelligence, Hospital Operations and Healthcare Consulting.
-
----
-
-## ⭐ Conclusion
-
-> The quality of an AI-generated answer begins with the quality of the question we ask.
-
----
-
-<p align="center">
-  🏥 Healthcare × 🤖 Artificial Intelligence × 🎯 Prompt Engineering
-</p>
-
-<p align="center">
-  Made by Pratham Mishra | MBA Healthcare Management | 2026
-</p>
+#ZeroShotPrompting #PromptEngineering #AIinHealthcare #MBAHealthcare #HospitalOperations #ChatGPT #ClaudeAI #ChitkaraBusinessSchool #CLO02
